@@ -1,0 +1,19 @@
+{
+  "name": "Lunar Surgery",
+  "id": "com.cellinlab.lunarsurgery",
+  "version": "0.2.0",
+  "build": 2,
+  "renderer": "hybrid",
+  "input": {
+    "touch": {
+      "needs": [],
+      "controls": "page"
+    }
+  },
+  "entry": "index.html",
+  "resolution": 1080,
+  "hybrid": {
+    "quality": "medium",
+    "rayScale": 0.5
+  }
+}
